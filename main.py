@@ -23,7 +23,7 @@ def pingGoogle(url):
 
 # Zapisuje wynik pingu do pliku pings.txt
 def saveToFile(content):
-    with open("pings.txt", "w") as file:  # Tryb zapisu nadpisuje plik
+    with open("pings.txt", "a") as file:  # Tryb zapisu nadpisuje plik
         file.write(content + "\n")
 
 # Zwraca aktualny czas w formacie ROK-MIESIĄC-DZIEŃ GODZINA:MINUTA:SEKUNDA
